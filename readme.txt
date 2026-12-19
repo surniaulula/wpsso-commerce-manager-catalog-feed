@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-WC Tested Up To: 11.3
+WC Tested Up To: 11.4.1
 Stable Tag: 4.14.0
 
 Meta (Facebook and Instagram) Commerce Manager Catalog Feed XMLs for WooCommerce and custom product pages.
@@ -106,6 +106,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 4.15.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0-dev.1.
+
 **Version 4.14.0 (2025/08/03)**
 
 * **New Features**
@@ -121,88 +136,13 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WordPress v6.0.
 	* WPSSO Core v21.0.0.
 
-**Version 4.13.0 (2025/06/22)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Added information about product inclusion criteria in the SSO &gt; Facebook Commerce Manager settings page.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* None.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v21.0.0.
-
-**Version 4.12.0 (2025/04/09)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Added a new `WPSSOCMCF_ADMIN_FEED_XML_STATS` constant (false by default).
-	* Removed the `WPSSOCMCF_XML_INFO_DISABLE` constant.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.20.0.
-
-**Version 4.11.0 (2024/12/11)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Updated vendor/sabre/uri v2.3.4 to v3.0.2.
-	* Updated vendor/sabre/xml v2.2.11 to v4.0.6.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.18.2.
-
-**Version 4.10.0 (2024/12/01)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Added a check for the required PHP XMLReader and XMLWriter extensions.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Updated vendor/sabre/uri v2.3.3 to v2.3.4.
-	* Updated vendor/sabre/xml v2.2.6 to v2.2.11.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.18.2.
-
 == Upgrade Notice ==
+
+= 4.15.0-dev.1 =
+
+(TBD) None.
 
 = 4.14.0 =
 
 (2025/08/03) Added information about the WPSSOCMCF_ADMIN_FEED_XML_STATS constant the SSO &gt; Google Merchant settings page.
-
-= 4.13.0 =
-
-(2025/06/22) Added information about product inclusion criteria in the SSO &gt; Facebook Commerce Manager settings page.
-
-= 4.12.0 =
-
-(2025/04/09) Added a new `WPSSOCMCF_ADMIN_FEED_XML_STATS` constant (false by default).
-
-= 4.11.0 =
-
-(2024/12/11) Updated vendor/sabre/uri and vendor/sabre/xml.
-
-= 4.10.0 =
-
-(2024/12/01) Added a check for the required PHP XMLReader and XMLWriter extensions.
 
