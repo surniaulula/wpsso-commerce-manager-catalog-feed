@@ -92,13 +92,13 @@ if ( ! class_exists( 'WpssoCmcfSubmenuFacebookCatalog' ) && class_exists( 'Wpsso
 
 					$table_rows[ 'cmcf_info_xml' ] = '<td colspan="2">' . $this->p->msgs->get( 'info-cmcf-xml' ) . '</td>';
 
-					$table_rows[ 'cmcf_feed_exp_secs' ] = $this->form->get_tr_hide( $in_view = 'basic', 'cmcf_feed_exp_secs' ) .
+					$table_rows[ 'cmcf_feed_exp_secs' ] = '' .
 						$this->form->get_th_html( _x( 'XML Cache Expiration', 'option label', 'wpsso-commerce-manager-catalog-feed' ),
 							$css_class = '', $css_id = 'cmcf_feed_exp_secs' ) .
 						'<td>' . $this->form->get_input( 'cmcf_feed_exp_secs', 'medium' ) . ' ' .
 							_x( 'seconds', 'option comment', 'wpsso-commerce-manager-catalog-feed' ) . '</td>';
 
-					$table_rows[ 'cmcf_feed_format' ] = $this->form->get_tr_hide( $in_view = 'basic', 'cmcf_feed_format' ) .
+					$table_rows[ 'cmcf_feed_format' ] = '' .
 						$this->form->get_th_html( _x( 'XML Format', 'option label', 'wpsso-commerce-manager-catalog-feed' ),
 							$css_class = '', $css_id = 'cmcf_feed_format' ) .
 						'<td>' . $this->form->get_select( 'cmcf_feed_format', $this->p->cf[ 'form' ][ 'feed_formats' ], 'medium' ) . '</td>';
