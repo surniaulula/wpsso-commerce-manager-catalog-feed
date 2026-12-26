@@ -13,7 +13,7 @@ Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
 WC Tested Up To: 11.4.1
-Stable Tag: 4.16.0
+Stable Tag: 4.17.0
 
 Meta (Facebook and Instagram) Commerce Manager Catalog Feed XMLs for WooCommerce and custom product pages.
 
