@@ -106,7 +106,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 4.17.0-rc.1 (2026/12/26)**
+**Version 4.17.0 (2026/12/26)**
 
 * **New Features**
 	* None.
@@ -119,7 +119,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 * **Requires At Least**
 	* PHP v7.4.33.
 	* WordPress v6.0.
-	* WPSSO Core v22.10.5-rc.1.
+	* WPSSO Core v22.10.5.
 
 **Version 4.16.0 (2026/12/21)**
 
@@ -168,7 +168,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 4.17.0-rc.1 =
+= 4.17.0 =
 
 (2026/12/26) Update for WPSSO Core v22.10.5 common and abstracted libraries.
 
