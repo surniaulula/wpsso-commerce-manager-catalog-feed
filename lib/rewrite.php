@@ -118,9 +118,11 @@ if ( ! class_exists( 'WpssoCmcfRewrite' ) ) {
 
 					break;
 
-				default;
+				default:
 
 					WpssoErrorException::http_error( 400 );
+
+					break;
 			}
 
 			/*
